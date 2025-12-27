@@ -1,0 +1,415 @@
+/* ================== RESET E ESTILOS GERAIS ================== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+body{
+    background-color: #fff;
+    height: 100%;
+}
+
+.interface{
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.flex{
+    display: flex;
+}
+
+h1 span{
+    color: #8372fc;
+}
+
+.btn-contato button{
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #8372fc;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .2s;
+    color: #fff;
+}
+
+h2.titulo{
+    color: #fff;
+    font-size: 34px;
+    text-align:center;
+}
+
+h2.titulo span{
+    font-size: 50px;
+    color: #8372fc;
+}
+
+button:hover,
+form .btn-enviar input:hover{
+    box-shadow: 0px 0px 8px black;
+    transform: scale(1.05);
+}
+.btn-contato button{
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight:600;
+    background-color: #5c5c5c;
+    border:0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .2s;
+}
+h2.titulo{
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* ================== CABEÇALHO ================== */
+header{
+    padding: 40px 4%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+header > .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a{
+    color: #5c5c5c;
+    text-decoration: none;
+    font-size:18px;
+    transition: .2s;
+}
+
+header nav.menu-desktop a:hover{
+    color: beige;
+    transform: scale(1.05);
+}
+
+header nav ul{
+    list-style: none;
+}
+
+header nav.menu-desktop ul li{
+    display: inline-block;
+    padding: 0 40px;
+}
+
+
+/* ================== TOPO DO SITE ================== */
+section.topo-do-site{
+    padding: 40px 4%;
+}
+
+section.topo-do-site .flex{
+    align-items: center;
+    justify-content: center;
+}
+
+.topo-do-site h1{
+    font-size: 60px;
+    color: #040303;
+}
+
+.topo-do-site .txt-topo-site p{
+    color: #363535;
+    margin: 40px 0;
+}
+
+.topo-do-site .img-topo-site img{
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+@keyframes flutuar{
+   0%{
+    top:0;
+   }
+   100%{
+    top: 30px;
+   }
+}
+
+/* ================== ESPECIALIDADES ================== */
+/* SEÇÃO ESPECIALIDADES */
+section.especialidades {
+    padding: 60px 4%;
+}
+
+section.especialidades .interface {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section.especialidades .titulo {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+section.especialidades p {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+/* FLEXBOX */
+section.especialidades .flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* CAIXAS */
+.especialidades .flexbox-container {
+    flex: 1;
+    min-width: 280px;
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    color: #424143;
+    transition: 0.3s;
+}
+
+.especialidades .flexbox-container:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ÍCONE */
+.especialidades .flexbox-container i {
+    font-size: 60px;
+    color: #8372fc;
+    margin-bottom: 15px;
+}
+
+/* TÍTULO */
+.especialidades .flexbox-container h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* TEXTO */
+.especialidades .flexbox-container p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* ================== PORTFOLIO ================== */
+section.portfolio{
+    padding: 0px 4%;
+}
+
+section.portfolio p{
+    text-align: center;
+}
+
+section.portfolio .flex{
+    justify-content: space-around;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+.img-port{
+    width: 360px;
+    height: 460px;
+    background-position: 100% 0%;
+    background-size: cover;
+    transition: 0.8s;
+    cursor: pointer;
+    border-radius: 40px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.img-port:hover{
+    background-position: 100% 100%;
+}
+
+/* ================== FORMULÁRIO ================== */
+section.formulario{
+    padding: 80px 4%;
+}
+
+section.formulario p{
+    text-align: center;
+}
+
+form{
+    max-width: 500px;
+    margin: 50px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input,
+form textarea{
+    width: 100%;
+    background-color: #4d494927;
+    border: 0;
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    font-size: 18px;
+}
+
+form textarea{
+    resize: none;
+}
+
+form .btn-enviar{
+    margin-top: 20px;
+    text-align: center;
+}
+
+form .btn-enviar input{
+    width: 120px;
+    background-color: #8372fc;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* ================== FOOTER ================== */
+.footer{
+    background: #111;
+    color: #ddd;
+    padding: 40px 0 20px;
+}
+
+.footer-container{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.footer-section{
+    flex: 1 1 250px;
+    margin-bottom: 20px;
+}
+
+.footer-section h3,
+.footer-section h4{
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.footer-section ul{
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li{
+    margin: 5px 0;
+}
+
+.footer-section ul li a{
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover{
+    color: #fff;
+}
+
+.social-links a{
+    font-size: 22px;
+    margin-right: 10px;
+    color: #bbb;
+    transition: 0.3s;
+}
+
+.social-links a:hover{
+    color: #fff;
+}
+
+.footer-bottom{
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid #333;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* ================== RESPONSIVO ================== */
+@media screen and (max-width:1020px){
+
+    .flex{
+        flex-direction: column;
+    }
+
+    h2.titulo{
+        font-size: 30px;
+        line-height: 35px;
+    }
+
+    .menu-desktop,
+    .btn-contato{
+        display: none;
+    }
+
+    .btn-abrir{
+        display: block;
+    }
+
+    section.topo-do-site{
+        padding: 20px 8%;
+    }
+
+    .topo-do-site h1{
+        font-size: 32px;
+    }
+
+    .topo-do-site .img-topo-site img{
+        width: 100%;
+        max-width: 350px;
+    }
+
+    section.especialidades{
+        padding: 30px 8%;
+    }
+
+    section.especialidades .flex{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    section.portfolio{
+        padding: 50px 8%;
+    }
+
+    section.portfolio .flex{
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .img-port{
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    section.formulario{
+        padding: 50px 8%;
+    }
+
+    footer .flex{
+        flex-direction: column;
+        gap: 30px;
+    }
+}
